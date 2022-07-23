@@ -3,6 +3,7 @@ A PCB is required to connect the amplifier/console DE-15 to the microcontroller.
 ## Requirements
 * Stackable through-hole socket for pin headers on the [S2 mini](https://www.wemos.cc/en/latest/s2/s2_mini.html) that can be fitted **either way up** (the [[Volume control knob]] will be connected to the pin headers on the other side of this)
 * DE-15 connector for the console and amplifier that will not conflict with the USB connector in either direction
+* PCB around the DE-15 connector for the amplifier must be shaped to allow it to fit into the back of the amplifier directly without an extension cable
 * Power the microcontroller from USB (the amplifier does not supply enough power)
 * Share ground (DE-15 pin 6) with the microcontroller and DE-15 shields
 * Connect console DE-15 pins 8, 12, 13, 15 to the microcontroller pins 21, 38, 39, 37
@@ -11,7 +12,7 @@ A PCB is required to connect the amplifier/console DE-15 to the microcontroller.
 * No connection to DE-15 pins 7, 9, 10, 11, 14
 * Transistor to allow power to the console (DE-15 pin 11) to be switched by the microcontroller pin 15
   * Support 3.3V power being supplied by the amplifier or the microcontroller
-* Connect amplifier DE-15 pin 11 to microcontroller pin 14 for presence detection
+* Connect amplifier DE-15 pin 11 to microcontroller pin 14 (via a transistor?) for presence detection
 
 ## Nice to have
 * Aux input (must be possible to pass-through if the connector for this is not populated)
