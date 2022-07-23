@@ -1,4 +1,4 @@
-I want a volume control knob to replace the console. I don't need to control the inputs or effect.
+For simple volume control without a console. No support for selecting inputs or the effect.
 
 ## Requirements
 * Looks/feels nice (the stock console volume control is good)
