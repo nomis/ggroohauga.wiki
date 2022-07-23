@@ -7,6 +7,7 @@ A PCB is required to connect the amplifier/console DE-15 to the microcontroller.
 * Share ground (pin 6) with the microcontroller and both DE-15 shields
 * Connect pins 8, 12, 13, 15 via the microcontroller and pass-through the rest (excluding pin 11)
 * Transistor to allow power to the console (pin 11) to be switched by the microcontroller
+  * Support 3.3V power being supplied by the amplifier or the microcontroller
 
 ## Nice to have
 * Aux input (must be possible to pass-through if the connector for this is not populated)
